@@ -91,4 +91,4 @@ section {
 MIRA MI PÁGINA AQUÍ: [PÁGINA](https://dsaw-2026-1.github.io/my-cv-part-b-Jusselth/), link: https://dsaw-2026-1.github.io/my-cv-part-b-Jusselth/
 
 ## IMAGEN TAREA CSS DINER
-[Imagen](./image.png)
+![Imagen](./image.png)
