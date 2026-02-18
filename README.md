@@ -88,4 +88,7 @@ section {
 
 ## PÁGINA:
 
-MIRA MI PÁGINA AQUÍ: [PÁGINA](https://dsaw-2026-1.github.io/my-cv-part-a-Jusselth/), link: https://dsaw-2026-1.github.io/my-cv-part-a-Jusselth/
+MIRA MI PÁGINA AQUÍ: [PÁGINA](https://dsaw-2026-1.github.io/my-cv-part-b-Jusselth/), link: https://dsaw-2026-1.github.io/my-cv-part-b-Jusselth/
+
+## IMAGEN TAREA CSS DINER
+[Imagen](./image.png)
